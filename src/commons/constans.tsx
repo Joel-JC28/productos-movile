@@ -1,0 +1,1 @@
+export const PRYMARY_COLOR = '#2ecc71';
